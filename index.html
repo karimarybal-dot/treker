@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Мои Привычки</h1>
+            <div class="stats-summary">
+                <div class="stat-card">
+                    <span id="total-habits">0</span>
+                    <small>Всего</small>
+                </div>
+                <div class="stat-card">
+                    <span id="best-streak">0</span>
+                    <small>Лучшая серия</small>
+                </div>
+            </div>
+        </header>
+
+        <form id="add-form">
+            <input type="text" id="habit-name" placeholder="Название привычки" required>
+            <select id="habit-color">
+                <option value="#4F46E5">Синий</option>
+                <option value="#10B981">Зеленый</option>
+                <option value="#F59E0B">Оранжевый</option>
+                <option value="#EC4899">Розовый</option>
+                <option value="#8B5CF6">Фиолетовый</option>
+            </select>
+            <button type="submit">+</button>
+        </form>
+
+        <div id="habits-list" class="habits-grid"></div>
+
+        <div class="chart-container">
+            <h2>Прогресс за неделю</h2>
+            <canvas id="progressChart"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
